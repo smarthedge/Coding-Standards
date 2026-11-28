@@ -1,5 +1,7 @@
 ## Dev Notes
 
+G00dC@de5
+
 ![May be a graphic of text](./DevNotes.assets/797841614_1355055400157265_8223739997298891120_n.jpg)
 
 ![May be an image of text](./DevNotes.assets/792596104_1353385816990890_4604824873257230748_n.jpg)
@@ -483,6 +485,10 @@
 
 ![No photo description available.](DevNotes.assets/700762898_122170408208934855_4775513243636277005_n.jpg)
 
-![No photo description available.](DevNotes.assets/697104498_122170277114934855_3048538670278044208_n.jpg)
+![No photo description available.](./DevNotes.assets/697104498_122170277114934855_3048538670278044208_n.jpg)
 
 ![No photo description available.](https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/693462852_122170074218934855_1641158607198361613_n.jpg?stp=dst-jpg_tt6&cstp=mx1122x1402&ctp=s1122x1402&_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=HS8Y7PbEnLoQ7kNvwGXZOM8&_nc_oc=AdpUz82zuN1mown9tb-8MX08ZU66llNlw4COqS4Url1Zr0Z3QDb42VXVZPznCerFAgjdG2scopFn_2tdibyX1OYk&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=ZEnD10Y55iH1Ls_Z_o5CJg&_nc_ss=7b2a8&oh=00_AQIMQiOGOYFQqmeRJPTIJUQRdu4Q6Iun0r_0Q3thvEHy4Q&oe=6AB700AF)
+
+
+
+![May be an image of text](./DevNotes.assets/909413150_1926911184938001_140110301927445076_n.jpg)
